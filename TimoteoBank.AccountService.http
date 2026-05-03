@@ -1,0 +1,6 @@
+@TimoteoBank.AccountService_HostAddress = http://localhost:5015
+
+GET {{TimoteoBank.AccountService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
