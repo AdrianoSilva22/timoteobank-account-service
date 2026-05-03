@@ -6,7 +6,6 @@ using TimoteoBank.AccountService.Messaging.Consumers;
 var builder = WebApplication.CreateBuilder(args);
 
 
-// DbContext
 builder.Services.AddDbContext<AccountDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
@@ -38,7 +37,5 @@ builder.Services.AddMassTransit(massTransitConfigurator =>
 });
 
 var app = builder.Build();
-
-// ❌ nenhum app.MapControllers();
 
 app.Run();
